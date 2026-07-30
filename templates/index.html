@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NER System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🧠 Named Entity Recognition System</h1>
+
+    <textarea id="textInput" placeholder="Enter your text here..."></textarea>
+
+    <button onclick="analyzeText()">Analyze</button>
+
+    <div id="result"></div>
+
+    <h2>📊 Entity Table</h2>
+    <table id="entityTable">
+        <thead>
+            <tr>
+                <th>Entity</th>
+                <th>Type</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>📈 Entity Count</h2>
+    <div id="stats"></div>
+</div>
+
+<footer>
+    <p>⚙️ Model: spaCy <b>en_core_web_sm</b> (trained on large English corpora)</p>
+    <p>👨‍💻 Developed by Abhi | NLP Project</p>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
