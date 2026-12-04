@@ -63,11 +63,6 @@ Document Processing
 Chatbots
 Content Analytics
 
-# Limitations
-Uses a pre-trained spaCy model
-Limited support for domain-specific entities
-English language focused
-
 # Future Improvements
 BERT-based NER
 Multilingual Support
@@ -79,3 +74,15 @@ Custom Model Training
 Om Sri Abhiram A
 
 # GitHub: https://github.com/abhiram-a
+
+# 🌐 Live Demo
+https://named-entity-recognition-system-0jfp.onrender.com/
+
+# Note: The application is hosted on Render's free tier. The service may take 30–60 seconds to wake up after a period of inactivity.
+
+# ⚠️ Limitations
+Uses spaCy's pre-trained en_core_web_sm model.
+May miss some organization names or domain-specific entities.
+Primarily designed for English-language text.
+Accuracy depends on the quality and structure of input text.
+Does not use custom-trained NER models.
